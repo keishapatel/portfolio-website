@@ -1,0 +1,229 @@
+/* ===== CSS VARIABLES ===== */
+:root {
+    --navy: #0D1B3E;
+    --navy-light: #162447;
+    --blue: #4F8EF7;
+    --blue-bright: #7EB3FF;
+    --white: #FFFFFF;
+    --cream: #F0EFEA;
+    --gray: #8892A4;
+}
+
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--navy);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+/* ===== HERO ===== */
+.hero {
+    min-height: 100vh;
+    padding-bottom: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding: 40px;
+    border-bottom: 1px solid rgba(79, 142, 247, 0.2);
+}
+
+.hero-tag {
+    font-family: 'Caveat', cursive;
+    font-size: 1.4rem;
+    color: var(--blue-bright);
+    position: absolute;
+    z-index: 10;
+}
+
+.top-left { top: 80px;
+    left: 60px;
+    transform: rotate(-8deg); }
+.top-right { top: 120px;
+    right: 80px;
+    transform: rotate(5deg); }
+
+.hero-name-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.hero-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(100px, 18vw, 220px);
+    color: var(--blue);
+    line-height: 0.85;
+    letter-spacing: -2px;
+}
+
+.hero-photo-placeholder {
+    width: 180px;
+    height: 240px;
+    background: var(--navy-light);
+    border: 2px dashed var(--blue);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gray);
+    font-size: 0.8rem;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.hero-meta {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 900px;
+    margin-top: 20px;
+    font-size: 0.85rem;
+    color: var(--gray);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* ===== ABOUT ===== */
+.about {
+    padding: 80px 80px 80px 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    border-bottom: 1px solid rgba(79, 142, 247, 0.2);
+}
+
+.about-text p {
+    font-size: 1.1rem;
+    color: var(--cream);
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.about-text strong {
+    color: var(--blue-bright);
+}
+
+.about-label {
+    font-family: 'Caveat', cursive;
+    font-size: 3rem;
+    color: var(--blue);
+    transform: rotate(-3deg);
+    display: block;
+    text-align: center;
+}
+
+/* ===== PROJECTS ===== */
+.projects {
+    padding: 100px 80px;
+    border-bottom: 1px solid rgba(79, 142, 247, 0.2);
+}
+
+.projects-heading {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 60px;
+}
+
+.big-text {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(60px, 10vw, 130px);
+    color: var(--blue);
+    line-height: 0.9;
+    display: block;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.project-card {
+    background: var(--navy-light);
+    border: 1px solid rgba(79, 142, 247, 0.15);
+    border-radius: 12px;
+    padding: 36px 30px;
+    transition: border-color 0.3s, transform 0.3s;
+}
+
+.project-card:hover {
+    border-color: var(--blue);
+    transform: translateY(-6px);
+}
+
+.project-number {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3rem;
+    color: rgba(79, 142, 247, 0.25);
+    line-height: 1;
+    margin-bottom: 12px;
+}
+
+.project-card h3 {
+    font-size: 1.2rem;
+    color: var(--white);
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    font-size: 0.9rem;
+    color: var(--gray);
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.project-tags span {
+    background: rgba(79, 142, 247, 0.1);
+    color: var(--blue-bright);
+    font-size: 0.75rem;
+    padding: 4px 12px;
+    border-radius: 20px;
+    border: 1px solid rgba(79, 142, 247, 0.3);
+}
+
+/* ===== CONTACT ===== */
+.contact {
+    padding: 100px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 40px;
+}
+
+.contact-left p {
+    color: var(--gray);
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.contact-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.handwritten {
+    font-family: 'Caveat', cursive;
+    font-size: 4rem;
+    color: var(--blue-bright);
+    line-height: 1;
+}
